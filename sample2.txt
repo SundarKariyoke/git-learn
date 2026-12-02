@@ -1,0 +1,6 @@
+This is a sample text 1 in sample2 file
+This is a sample 2 text file2
+This is dev modified sample file
+This is dev modified2 sample file
+This is dev modified2 sample file
+login mod sample file

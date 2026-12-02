@@ -1,0 +1,5 @@
+Project: MAD
+Language: JavaScript
+Framework: React
+Backend: Node.js
+Database: MongoDB
