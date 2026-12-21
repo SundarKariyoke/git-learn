@@ -1,2 +1,3 @@
 Authentication Module
 Login: Email and Password
+Logout: End user session
