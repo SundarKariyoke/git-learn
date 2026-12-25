@@ -1,1 +1,2 @@
 Project: Tusk
+Description: Social networking application
