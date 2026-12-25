@@ -1,3 +1,4 @@
 Login Module
 Email and Password Authentication
 Password: Minimum 8 characters
+Forgot Password: Password recovery
