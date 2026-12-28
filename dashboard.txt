@@ -1,0 +1,4 @@
+Dashboard Module
+Display User Statistics
+Recent Activity: Display latest user actions
+Notifications: Display unread notification count
